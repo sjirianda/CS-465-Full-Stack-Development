@@ -59,7 +59,7 @@ Testing ensures endpoints respond as expected, handle payloads correctly, and se
 
 ---
 
-## 💡 Reflection  
+## Reflection  
 
 This project and course experience significantly advanced my professional development toward becoming a **software engineer**.  
 
